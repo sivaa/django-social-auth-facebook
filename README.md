@@ -1,21 +1,16 @@
-django-social-auth-facebook
-===========================
+# Facebook Connect sign-in for Django admin
 
-Facebook Connect integration for Django Admin Interface using django-social-auth 
+This example used `django-social-auth` to sign in to Django admin with Facebook Connect. The setup below reflects the provider and library versions available at the time.
 
-Installation
-------------
+*Historical sign-in example, 2012.*
 
-- $ virtualenv django-social-auth-facebook
-- activate the virtual environment (Source/activate.bat (or)  source bin/activate) 
-- $ pip install -r requirements.txt (uncomment the MySQL-python if you are using mysql)
+## Original setup
 
-- Create a facebook app in https://developers.facebook.com/apps and update FACEBOOK_APP_ID & FACEBOOK_API_SECRET properties
+- Create a virtual environment with `virtualenv django-social-auth-facebook`.
+- Activate the virtual environment.
+- Install the original dependencies with `pip install -r requirements.txt`. The MySQL driver is optional.
+- The demo used the [Facebook Connect developer site](https://developers.facebook.com/apps) to register the app and set `FACEBOOK_APP_ID` and `FACEBOOK_API_SECRET`.
 
+## Original configuration
 
-Configuration
-------------
-
-The new users can be given the super user permissions using
-
-SOCIAL_AUTH_CREATE_USERS_AS_SUPER_ADMIN = True
+The original demo supported `SOCIAL_AUTH_CREATE_USERS_AS_SUPER_ADMIN = True`. This grants administrator access to every new user. Keep it disabled.
